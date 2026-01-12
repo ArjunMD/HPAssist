@@ -1,0 +1,70 @@
+# -------------------------
+# Python / general
+# -------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+dist/
+build/
+pip-wheel-metadata/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+
+# -------------------------
+# Virtual environments
+# -------------------------
+.venv/
+venv/
+env/
+ENV/
+
+# -------------------------
+# Streamlit
+# -------------------------
+.streamlit/secrets.toml
+.streamlit/*.toml
+
+# If you want to keep config.toml tracked, use this instead:
+# .streamlit/secrets.toml
+# .streamlit/*.toml
+# !.streamlit/config.toml
+
+# -------------------------
+# Secrets / env files / keys
+# -------------------------
+.env
+.env.*
+*.env
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+*credentials*.json
+*service-account*.json
+
+# -------------------------
+# Data / local artifacts (adjust to your project)
+# -------------------------
+data/
+versions/
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# -------------------------
+# OS / editor
+# -------------------------
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
